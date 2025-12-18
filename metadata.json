@@ -1,0 +1,7 @@
+{
+  "name": "Arix Signature Tree",
+  "description": "A high-fidelity 3D interactive Christmas tree featuring luxury aesthetics, morphing geometry, and cinematic post-processing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
